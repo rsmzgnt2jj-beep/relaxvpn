@@ -1,0 +1,190 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RelaxVPN</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #080b18;
+    color: white;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: #7595ff;
+}
+
+nav a {
+    color: #c4c9df;
+    text-decoration: none;
+    margin-left: 25px;
+}
+
+.hero {
+    min-height: 75vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px 20px;
+    background:
+    radial-gradient(circle at center, #202c62 0%, #080b18 65%);
+}
+
+.hero h1 {
+    font-size: clamp(42px, 8vw, 75px);
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #7898ff;
+}
+
+.hero p {
+    color: #b5bdd8;
+    font-size: 18px;
+    max-width: 550px;
+    line-height: 1.7;
+}
+
+.button {
+    display: inline-block;
+    margin-top: 35px;
+    padding: 17px 38px;
+    background: #527cff;
+    color: white;
+    text-decoration: none;
+    border-radius: 14px;
+    font-size: 17px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.button:hover {
+    background: #7898ff;
+    transform: translateY(-3px);
+}
+
+.features {
+    padding: 65px 8%;
+    text-align: center;
+}
+
+.features h2 {
+    font-size: 34px;
+    margin-bottom: 35px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #131a31;
+    padding: 35px 20px;
+    border: 1px solid #29365c;
+    border-radius: 20px;
+}
+
+.card h3 {
+    color: #829fff;
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #aeb8d4;
+    line-height: 1.6;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    color: #7d89a9;
+    border-top: 1px solid #202945;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">RelaxVPN</div>
+    <nav>
+        <a href="#home">Главная</a>
+        <a href="#features">Возможности</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <h1>Интернет без <span>границ</span></h1>
+
+    <p>
+        RelaxVPN — твоя свобода в интернете.
+        Современный дизайн, удобство и комфорт
+        в одном месте.
+    </p>
+
+    <a href="#features" class="button">
+        Узнать больше
+    </a>
+</section>
+
+<section class="features" id="features">
+    <h2>Почему RelaxVPN?</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>🔒 Безопасность</h3>
+            <p>
+                Узнай больше о технологиях
+                защиты интернет-соединения.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>⚡ Скорость</h3>
+            <p>
+                Удобный интерфейс и
+                простой доступ к информации.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>🌍 Свобода</h3>
+            <p>
+                Современный подход
+                к использованию интернета.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    © 2026 RelaxVPN. All rights reserved.
+</footer>
+
+</body>
+</html>
